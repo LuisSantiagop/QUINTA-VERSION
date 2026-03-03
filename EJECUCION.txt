@@ -1,0 +1,5 @@
+pyinstaller LAPTOP.spec
+
+pyinstaller DESKTOP.spec
+
+pyinstaller DESKTOP_DUPLICADO.spec
